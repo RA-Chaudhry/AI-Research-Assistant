@@ -1,0 +1,17 @@
+.env
+# Local Python environment
+assistant/
+venv/
+
+# Cache and build artifacts
+__pycache__/
+*.pyc
+
+# Generated runtime data
+data/
+chroma_db/
+chroma_db_fast/
+conversation_history/
+embedding_cache/
+reports/
+pdf_library.db
